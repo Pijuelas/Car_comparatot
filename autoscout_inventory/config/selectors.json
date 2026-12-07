@@ -1,0 +1,30 @@
+{
+  "listing_card": [
+    "[data-testid*='listing']",
+    "article",
+    "[class*='ListItem']",
+    "[class*='list-item']"
+  ],
+  "listing_link": [
+    "a[href*='/angebote/']"
+  ],
+  "image": [
+    "img",
+    "meta[property='og:image']"
+  ],
+  "next_page": [
+    "a[rel='next']",
+    "a[aria-label*='Next']",
+    "a[aria-label*='Weiter']"
+  ],
+  "label_value_containers": [
+    "dl",
+    "table",
+    "[class*='vehicle-data']",
+    "[class*='detail']"
+  ],
+  "next_page_button": [
+    "button.sr-pagination-button--next",
+    "button[aria-label^='Zu Seite ']"
+  ]
+}
